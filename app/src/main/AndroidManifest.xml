@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.retrotech.disc_agric">
+    package="com.retrotech.he_banking">
 
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.INTERNET" />
@@ -19,318 +19,318 @@
         android:supportsRtl="true"
         android:theme="@style/MyTheme">
         <activity
-            android:name="com.retrotech.disc_agric.FacilitatorRegisterActivity"
+            android:name="com.retrotech.he_banking.FacilitatorRegisterActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewSocialFundFacilitatorActivity"
+            android:name="com.retrotech.he_banking.ViewSocialFundFacilitatorActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewFinesFacilitatorActivity"
+            android:name="com.retrotech.he_banking.ViewFinesFacilitatorActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterLoanRepaymentEdit"
+            android:name="com.retrotech.he_banking.BookWriterLoanRepaymentEdit"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ConstitutionBookWriterActivity"
+            android:name="com.retrotech.he_banking.ConstitutionBookWriterActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewRepaymentFacilitatorActivity"
+            android:name="com.retrotech.he_banking.ViewRepaymentFacilitatorActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewLoanFacilitatorActivity"
+            android:name="com.retrotech.he_banking.ViewLoanFacilitatorActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberGroupLoanRepaymentsActivity"
+            android:name="com.retrotech.he_banking.OrdinaryMemberGroupLoanRepaymentsActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberLoanRepaymentsActivity"
+            android:name="com.retrotech.he_banking.OrdinaryMemberLoanRepaymentsActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterGroupLoanRepaymentActivity"
+            android:name="com.retrotech.he_banking.BookWriterGroupLoanRepaymentActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberMyGroupLoanActivity"
+            android:name="com.retrotech.he_banking.OrdinaryMemberMyGroupLoanActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberMyLoanActivity"
+            android:name="com.retrotech.he_banking.OrdinaryMemberMyLoanActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.FacilitatorProfileActivity"
+            android:name="com.retrotech.he_banking.FacilitatorProfileActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewGroupSavingsFacilitatorActivity"
+            android:name="com.retrotech.he_banking.ViewGroupSavingsFacilitatorActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.MemberProfileActivity"
+            android:name="com.retrotech.he_banking.MemberProfileActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewTotalFineOrdinaryMemberActivity"
+            android:name="com.retrotech.he_banking.ViewTotalFineOrdinaryMemberActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewTotalFineBookWriterActivity"
+            android:name="com.retrotech.he_banking.ViewTotalFineBookWriterActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryTotalSocialFundsCollectedActivity"
+            android:name="com.retrotech.he_banking.OrdinaryTotalSocialFundsCollectedActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryViewSocialFundsForMembersActivity"
+            android:name="com.retrotech.he_banking.OrdinaryViewSocialFundsForMembersActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberSocialFundDashboard"
+            android:name="com.retrotech.he_banking.OrdinaryMemberSocialFundDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.SocialFundDisbursementActivity"
+            android:name="com.retrotech.he_banking.SocialFundDisbursementActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberViewRegister"
+            android:name="com.retrotech.he_banking.OrdinaryMemberViewRegister"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.TotalSocialFundsCollectedActivity"
+            android:name="com.retrotech.he_banking.TotalSocialFundsCollectedActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewSocialFundsForMembersActivity"
+            android:name="com.retrotech.he_banking.ViewSocialFundsForMembersActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterViewRegister"
+            android:name="com.retrotech.he_banking.BookWriterViewRegister"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterConductRegisterActivity"
+            android:name="com.retrotech.he_banking.BookWriterConductRegisterActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterViewMemberRegisterActivity"
+            android:name="com.retrotech.he_banking.BookWriterViewMemberRegisterActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.FacilitatorMemberDetailsActivity"
+            android:name="com.retrotech.he_banking.FacilitatorMemberDetailsActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ProfileActivity"
+            android:name="com.retrotech.he_banking.ProfileActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberFinesDashboard"
+            android:name="com.retrotech.he_banking.OrdinaryMemberFinesDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberRepaymentDashboard"
+            android:name="com.retrotech.he_banking.OrdinaryMemberRepaymentDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberLoanRequestDashboard"
+            android:name="com.retrotech.he_banking.OrdinaryMemberLoanRequestDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryGroupTransactionHistoryActivity"
+            android:name="com.retrotech.he_banking.OrdinaryGroupTransactionHistoryActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberTransactionHistoryActivity"
+            android:name="com.retrotech.he_banking.OrdinaryMemberTransactionHistoryActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMemberSavingsDashboard"
+            android:name="com.retrotech.he_banking.OrdinaryMemberSavingsDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMembersDetailsActivity"
+            android:name="com.retrotech.he_banking.OrdinaryMembersDetailsActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.OrdinaryMembersActivity"
+            android:name="com.retrotech.he_banking.OrdinaryMembersActivity"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterMemberRegisterDashboard"
+            android:name="com.retrotech.he_banking.BookWriterMemberRegisterDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterSocialDashboard"
+            android:name="com.retrotech.he_banking.BookWriterSocialDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterFinesDashboard"
+            android:name="com.retrotech.he_banking.BookWriterFinesDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterRepaymentDashboard"
+            android:name="com.retrotech.he_banking.BookWriterRepaymentDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterLoanRequestDashboard"
+            android:name="com.retrotech.he_banking.BookWriterLoanRequestDashboard"
             android:exported="false">
             <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
         </activity>
         <activity
-            android:name="com.retrotech.disc_agric.ViewActualMembersFacilitator"
+            android:name="com.retrotech.he_banking.ViewActualMembersFacilitator"
             android:exported="false" />
         <activity
-            android:name="com.retrotech.disc_agric.FacilitatorViewGroupsActivity"
+            android:name="com.retrotech.he_banking.FacilitatorViewGroupsActivity"
             android:exported="false"
-            android:parentActivityName="com.retrotech.disc_agric.FacilitatorGroupAdminDashboard" />
+            android:parentActivityName="com.retrotech.he_banking.FacilitatorGroupAdminDashboard" />
         <activity
-            android:name="com.retrotech.disc_agric.BookWriterAdminDashboard"
+            android:name="com.retrotech.he_banking.BookWriterAdminDashboard"
             android:exported="false" />
         <activity
-            android:name="com.retrotech.disc_agric.AddMemberToGroupActivity"
+            android:name="com.retrotech.he_banking.AddMemberToGroupActivity"
             android:exported="false"
-            android:parentActivityName="com.retrotech.disc_agric.FacilitatorGroupAdminDashboard" />
+            android:parentActivityName="com.retrotech.he_banking.FacilitatorGroupAdminDashboard" />
         <activity
-            android:name="com.retrotech.disc_agric.FacilitatorGroupAdminDashboard"
+            android:name="com.retrotech.he_banking.FacilitatorGroupAdminDashboard"
             android:exported="false" />
         <activity
-            android:name="com.retrotech.disc_agric.SplashActivity"
+            android:name="com.retrotech.he_banking.SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -338,51 +338,51 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name="com.retrotech.disc_agric.LoginActivity" />
+        <activity android:name="com.retrotech.he_banking.LoginActivity" />
         <activity
-            android:name="com.retrotech.disc_agric.MainActivity"
-            android:parentActivityName="com.retrotech.disc_agric.MemberProfileActivity" />
-        <activity android:name="com.retrotech.disc_agric.MyTransactionsHistoryActivity" />
-        <activity android:name="com.retrotech.disc_agric.MembersActivity" />
-        <activity android:name="com.retrotech.disc_agric.MembersDetailsActivity" />
-        <activity android:name="com.retrotech.disc_agric.NewLoanRequestActivity" />
-        <activity android:name="com.retrotech.disc_agric.NewMemberActivity" />
-        <activity android:name="com.retrotech.disc_agric.MyLoanRequestsActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookWriterMembersActivity" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorGroupTransactionsHistoryActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookWriterLoansActivity" />
-        <activity android:name="com.retrotech.disc_agric.NewPaymentActivity" />
+            android:name="com.retrotech.he_banking.MainActivity"
+            android:parentActivityName="com.retrotech.he_banking.MemberProfileActivity" />
+        <activity android:name="com.retrotech.he_banking.MyTransactionsHistoryActivity" />
+        <activity android:name="com.retrotech.he_banking.MembersActivity" />
+        <activity android:name="com.retrotech.he_banking.MembersDetailsActivity" />
+        <activity android:name="com.retrotech.he_banking.NewLoanRequestActivity" />
+        <activity android:name="com.retrotech.he_banking.NewMemberActivity" />
+        <activity android:name="com.retrotech.he_banking.MyLoanRequestsActivity" />
+        <activity android:name="com.retrotech.he_banking.BookWriterMembersActivity" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorGroupTransactionsHistoryActivity" />
+        <activity android:name="com.retrotech.he_banking.BookWriterLoansActivity" />
+        <activity android:name="com.retrotech.he_banking.NewPaymentActivity" />
         <activity
-            android:name="com.retrotech.disc_agric.FacilitatorGroupsActivity"
-            android:parentActivityName="com.retrotech.disc_agric.FacilitatorGroupAdminDashboard" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorNewMemberActivity" />
+            android:name="com.retrotech.he_banking.FacilitatorGroupsActivity"
+            android:parentActivityName="com.retrotech.he_banking.FacilitatorGroupAdminDashboard" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorNewMemberActivity" />
         <activity
-            android:name="com.retrotech.disc_agric.FacilitatorNewGroupActivity"
+            android:name="com.retrotech.he_banking.FacilitatorNewGroupActivity"
             android:windowSoftInputMode="adjustPan" />
-        <activity android:name="com.retrotech.disc_agric.GroupDetailsActivity" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorManageGroupsActivity" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorGroupSavings" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorGroupLoans" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorGroupRepayments" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorGroupFines" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorMembersFines" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorMembersLoans" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorMembersRepayments" />
-        <activity android:name="com.retrotech.disc_agric.BookwriterRepaymentsActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookWriterSavingsOptionsDashboard" />
-        <activity android:name="com.retrotech.disc_agric.BookwriterSavingsActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookwriterFinesActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookwriterSocialFundActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookwriterNewMemberActivity" />
-        <activity android:name="com.retrotech.disc_agric.MyGroupTransactionsHistoryActivity" />
-        <activity android:name="com.retrotech.disc_agric.NewLoanRepaymentActivity" />
-        <activity android:name="com.retrotech.disc_agric.ChargeFineActivity" />
-        <activity android:name="com.retrotech.disc_agric.NewSocialFundActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookwriterGroupLoansActivity" />
-        <activity android:name="com.retrotech.disc_agric.FacilitatorGroupLoansActivity" />
-        <activity android:name="com.retrotech.disc_agric.BookWriterSavingEdit" />
-        <activity android:name="com.retrotech.disc_agric.PostFineActivity" />
-        <activity android:name="com.retrotech.disc_agric.SignUpActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.retrotech.he_banking.GroupDetailsActivity" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorManageGroupsActivity" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorGroupSavings" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorGroupLoans" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorGroupRepayments" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorGroupFines" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorMembersFines" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorMembersLoans" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorMembersRepayments" />
+        <activity android:name="com.retrotech.he_banking.BookwriterRepaymentsActivity" />
+        <activity android:name="com.retrotech.he_banking.BookWriterSavingsOptionsDashboard" />
+        <activity android:name="com.retrotech.he_banking.BookwriterSavingsActivity" />
+        <activity android:name="com.retrotech.he_banking.BookwriterFinesActivity" />
+        <activity android:name="com.retrotech.he_banking.BookwriterSocialFundActivity" />
+        <activity android:name="com.retrotech.he_banking.BookwriterNewMemberActivity" />
+        <activity android:name="com.retrotech.he_banking.MyGroupTransactionsHistoryActivity" />
+        <activity android:name="com.retrotech.he_banking.NewLoanRepaymentActivity" />
+        <activity android:name="com.retrotech.he_banking.ChargeFineActivity" />
+        <activity android:name="com.retrotech.he_banking.NewSocialFundActivity" />
+        <activity android:name="com.retrotech.he_banking.BookwriterGroupLoansActivity" />
+        <activity android:name="com.retrotech.he_banking.FacilitatorGroupLoansActivity" />
+        <activity android:name="com.retrotech.he_banking.BookWriterSavingEdit" />
+        <activity android:name="com.retrotech.he_banking.PostFineActivity" />
+        <activity android:name="com.retrotech.he_banking.SignUpActivity" android:windowSoftInputMode="adjustResize"/>
     </application>
 
 </manifest>
