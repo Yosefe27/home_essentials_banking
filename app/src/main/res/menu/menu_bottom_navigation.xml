@@ -14,11 +14,4 @@
     android:title="Profile"
     app:showAsAction="ifRoom" />
 
-    <item
-        android:id="@+id/action_constitution"
-        android:enabled="true"
-        android:icon="@drawable/ic_constitution"
-        android:title="Constitution"
-        app:showAsAction="ifRoom" />
-
 </menu>
